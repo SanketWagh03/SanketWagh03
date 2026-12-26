@@ -1,6 +1,6 @@
 # Hi, I'm Sanket Wagh 👋
 
-### Data Analyst | Business Intelligence | Power BI | SQL | Python | Excel
+### Data Analyst | Business Intelligence | Power BI | SQL | Python | Excel | Gen AI
 
 📍 Pune, Maharashtra, India
 
