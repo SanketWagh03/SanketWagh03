@@ -100,6 +100,7 @@ G H Raisoni Institute of Engineering & Business Management, Jalgaon
 - **LinkedIn:** https://linkedin.com/in/sanket-wagh-953051419
 - **GitHub:** https://github.com/SanketWagh03
 - **Email:** sanketwagh0301@gmail.com
+- **Portfolio:** Visit My Portfolio
 - **Location:** Pune, Maharashtra, India
 
 ---
